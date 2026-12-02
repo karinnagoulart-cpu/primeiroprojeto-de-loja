@@ -1,0 +1,190 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bella Moda | Moda Feminina</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+   
+<header class="cabecalho">
+
+    <div class="logo">
+        <h1>Bella Moda</h1>
+        <span>MODA FEMININA</span>
+    </div>
+
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#produtos">Coleção</a>
+        <a href="#sobre">Nossa história</a>
+        <a href="#contato">Contato</a>
+    </nav>
+
+</header>
+
+    <main>
+       
+<section id="inicio" class="banner">
+
+    <div class="banner-conteudo">
+
+        <span>COLEÇÃO EXCLUSIVA</span>
+
+        <h2>Vista sua melhor versão!</h2>
+
+        <p>
+            Descubra roupas que combinam com
+            sua personalidade e seu estilo.
+        </p>
+
+        <a href="#produtos" class="botao-banner">
+            CONHEÇA NOSSA COLEÇÃO
+        </a>
+
+    </div>
+
+</section>
+
+
+        
+<section id="produtos" class="produtos">
+    <h2>Nossa coleção</h2>
+    <p>Escolha suas peças favoritas!</p>
+
+    <div class="container-produtos">
+
+        <div class="produto">
+            <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=600" alt="Vestido feminino">
+            <h3>Vestido Elegance</h3>
+            <p class="preco">R$ 149,90</p>
+            <button onclick="comprarProduto('Vestido Elegance', '149,90')">
+                Comprar pelo WhatsApp
+            </button>
+        </div>
+
+        <div class="produto">
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=600" alt="Look feminino">
+            <h3>Conjunto Moderno</h3>
+            <p class="preco">R$ 189,90</p>
+            <button onclick="comprarProduto('Conjunto Moderno', '189,90')">
+                Comprar pelo WhatsApp
+            </button>
+        </div>
+
+        <div class="produto">
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=600" alt="Moda feminina">
+            <h3>Look Casual</h3>
+            <p class="preco">R$ 119,90</p>
+            <button onclick="comprarProduto('Look Casual', '119,90')">
+                Comprar pelo WhatsApp
+            </button>
+        </div>
+
+        <div class="produto">
+            <img src="https://images.unsplash.com/photo-1551232864-3f0890e580d9?w=600" alt="Coleção de roupas">
+            <h3>Blusa Charmosa</h3>
+            <p class="preco">R$ 89,90</p>
+            <button onclick="comprarProduto('Blusa Charmosa', '89,90')">
+                Comprar pelo WhatsApp
+            </button>
+        </div>
+
+    </div>
+</section>
+
+
+        <section id="sobre">
+            <h2>Sobre nós</h2>
+            <p>
+                A Bella Moda nasceu para celebrar a beleza,
+                a confiança e a personalidade de cada mulher.
+            </p>
+        </section>
+
+       
+<section id="contato" class="contato">
+
+    <h2>Fale com a Bella Moda</h2>
+
+    <p>Estamos prontas para atender você!</p>
+
+    <form id="formContato">
+
+        <input
+            type="text"
+            id="nome"
+            placeholder="Seu nome"
+            required
+        >
+
+        <input
+            type="email"
+            id="email"
+            placeholder="Seu e-mail"
+            required
+        >
+
+        <textarea
+            id="mensagem"
+            placeholder="Escreva sua mensagem"
+            required
+        ></textarea>
+
+        <button type="submit">
+            Enviar mensagem
+        </button>
+
+    </form>
+
+</section>
+
+    </main>
+
+   
+   
+<footer class="rodape">
+
+    <h2>Bella Moda</h2>
+
+    <p>Seu estilo, sua essência!</p>
+
+    <div class="redes-sociais">
+
+        <a href="https://www.instagram.com/"
+           target="_blank"
+           rel="noopener noreferrer">Instagram</a>
+
+        <a href="https://www.facebook.com/"
+           target="_blank"
+           rel="noopener noreferrer">Facebook</a>
+
+    </div>
+
+    <p class="direitos">
+        © 2026 Bella Moda.
+        Todos os direitos reservados.
+    </p>
+
+</footer>
+
+
+    <script src="script.js"></script>
+
+    <a href="https://wa.me/5531999999999"
+       class="whatsapp-flutuante"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Fale conosco pelo WhatsApp">
+        WhatsApp
+    </a>
+
+</body>
+</html>
+

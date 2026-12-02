@@ -1,0 +1,319 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff9f7;
+    color: #514344;
+}
+
+/* CABEÇALHO */
+
+header {
+    background-color: #f5dfe3;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    color: #9c596d;
+    font-size: 36px;
+}
+
+header p {
+    margin: 10px;
+}
+
+/* MENU */
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #704b56;
+    margin: 10px;
+    font-weight: bold;
+}
+
+/* SEÇÕES */
+
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+section h2 {
+    color: #a65d75;
+    margin-bottom: 20px;
+}
+
+section p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+/* RODAPÉ */
+
+footer {
+    background-color: #f5dfe3;
+    text-align: center;
+    padding: 25px;
+}
+
+/* CATÁLOGO DE PRODUTOS */
+
+.produtos {
+    background-color: #fff9f7;
+}
+
+.container-produtos {
+    max-width: 1100px;
+    margin: 35px auto 0;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.produto {
+    background-color: white;
+    border-radius: 12px;
+    padding: 15px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    transition: transform 0.3s;
+}
+
+.produto:hover {
+    transform: translateY(-5px);
+}
+
+.produto img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.produto h3 {
+    margin-top: 15px;
+    color: #704b56;
+}
+
+.preco {
+    color: #a65d75;
+    font-weight: bold;
+    margin: 12px 0;
+}
+
+.produto button {
+    background-color: #a65d75;
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.produto button:hover {
+    background-color: #81445a;
+}
+
+/* ADAPTAÇÃO PARA CELULARES */
+
+@media (max-width: 800px) {
+    .container-produtos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .container-produtos {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* CABEÇALHO PROFISSIONAL */
+
+.cabecalho {
+    background: #f5dfe3;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+.logo h1 {
+    color: #9c596d;
+    font-family: Georgia, serif;
+    font-size: 34px;
+}
+
+.logo span {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 4px;
+    text-align: center;
+}
+
+.cabecalho nav a {
+    margin: 10px;
+    text-decoration: none;
+    color: #704b56;
+}
+
+/* BANNER PRINCIPAL */
+
+.banner {
+    min-height: 450px;
+    background:
+        linear-gradient(
+            rgba(70, 40, 45, 0.25),
+            rgba(70, 40, 45, 0.25)
+        ),
+        url("https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1600")
+        center/cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    padding: 50px;
+}
+
+.banner-conteudo {
+    max-width: 550px;
+    color: white;
+}
+
+.banner-conteudo span {
+    letter-spacing: 3px;
+}
+
+.banner-conteudo h2 {
+    font-family: Georgia, serif;
+    font-size: 48px;
+    margin: 20px 0;
+}
+
+.banner-conteudo p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.botao-banner {
+    display: inline-block;
+    background: #a65d75;
+    color: white;
+    text-decoration: none;
+    padding: 15px 25px;
+    border-radius: 5px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+
+    .cabecalho {
+        flex-direction: column;
+    }
+
+    .cabecalho nav {
+        margin-top: 15px;
+        text-align: center;
+    }
+
+    .banner {
+        padding: 25px;
+        min-height: 380px;
+    }
+
+    .banner-conteudo h2 {
+        font-size: 34px;
+    }
+}
+
+.whatsapp-flutuante {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: #25D366;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+    z-index: 1000;
+}
+
+/* FORMULÁRIO DE CONTATO */
+
+.contato {
+    background-color: #f5dfe3;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+#formContato {
+    max-width: 500px;
+    margin: 30px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#formContato input,
+#formContato textarea {
+    padding: 15px;
+    border: 1px solid #d8b6c0;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+#formContato textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+#formContato button {
+    padding: 15px;
+    background-color: #a65d75;
+    color: white;
+    border: none;
+    border-radius: 6px;
+/* RODAPÉ */
+
+.rodape {
+    background-color: #704b56;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.rodape h2 {
+    font-family: Georgia, serif;
+    margin-bottom: 10px;
+}
+
+.redes-sociais {
+    margin: 20px;
+}
+
+.redes-sociais a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+.direitos {
+    font-size: 13px;
+    margin-top: 25px;
+}
